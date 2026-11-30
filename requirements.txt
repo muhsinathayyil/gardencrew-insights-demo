@@ -1,0 +1,11 @@
+streamlit>=1.50
+pandas>=2.2
+numpy>=2.0
+plotly>=5.20
+openpyxl>=3.1
+xlrd>=2.0
+requests>=2.31
+python-dotenv>=1.0
+rapidfuzz>=3.6
+statsmodels>=0.14
+fpdf2>=2.7
